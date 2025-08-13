@@ -1,0 +1,127 @@
+TableType,# of elements,Test,Time (ms)
+TableAsArray,10000,Insert,0.14
+TableAsArray,10000,Random Lookup,0.13
+TableAsArray,10000,Skewed Lookup,0.14
+TableAsArray,10000,Non-existent Lookup,0.14
+TableAsArray,10000,Remove,0.07
+
+TableAsList,10000,Insert,0.83
+TableAsList,10000,Random Lookup,0.84
+TableAsList,10000,Skewed Lookup,0.82
+TableAsList,10000,Non-existent Lookup,1.66
+TableAsList,10000,Remove,0.42
+
+TableAsMTF,10000,Insert,0.85
+TableAsMTF,10000,Random Lookup,0.93
+TableAsMTF,10000,Skewed Lookup,0.39
+TableAsMTF,10000,Non-existent Lookup,1.88
+TableAsMTF,10000,Remove,0.48
+
+TableAsArray,10000,Insert,0.14
+TableAsArray,10000,Random Lookup,0.13
+TableAsArray,10000,Skewed Lookup,0.14
+TableAsArray,10000,Non-existent Lookup,0.14
+TableAsArray,10000,Remove,0.07
+
+TableAsList,10000,Insert,0.82
+TableAsList,10000,Random Lookup,0.88
+TableAsList,10000,Skewed Lookup,0.82
+TableAsList,10000,Non-existent Lookup,1.68
+TableAsList,10000,Remove,0.42
+
+TableAsMTF,10000,Insert,0.84
+TableAsMTF,10000,Random Lookup,0.97
+TableAsMTF,10000,Skewed Lookup,0.38
+TableAsMTF,10000,Non-existent Lookup,1.89
+TableAsMTF,10000,Remove,0.45
+
+TableAsArray,100,Insert,0.01
+TableAsArray,100,Random Lookup,0.01
+TableAsArray,100,Skewed Lookup,0.01
+TableAsArray,100,Non-existent Lookup,0.01
+TableAsArray,100,Remove,0.01
+
+TableAsList,100,Insert,0.01
+TableAsList,100,Random Lookup,0.01
+TableAsList,100,Skewed Lookup,0.01
+TableAsList,100,Non-existent Lookup,0.02
+TableAsList,100,Remove,0.00
+
+TableAsMTF,100,Insert,0.01
+TableAsMTF,100,Random Lookup,0.01
+TableAsMTF,100,Skewed Lookup,0.00
+TableAsMTF,100,Non-existent Lookup,0.02
+TableAsMTF,100,Remove,0.00
+
+TableAsArray,500,Insert,0.04
+TableAsArray,500,Random Lookup,0.04
+TableAsArray,500,Skewed Lookup,0.03
+TableAsArray,500,Non-existent Lookup,0.07
+TableAsArray,500,Remove,0.05
+
+TableAsList,500,Insert,0.04
+TableAsList,500,Random Lookup,0.04
+TableAsList,500,Skewed Lookup,0.04
+TableAsList,500,Non-existent Lookup,0.08
+TableAsList,500,Remove,0.02
+
+TableAsMTF,500,Insert,0.04
+TableAsMTF,500,Random Lookup,0.04
+TableAsMTF,500,Skewed Lookup,0.02
+TableAsMTF,500,Non-existent Lookup,0.08
+TableAsMTF,500,Remove,0.02
+
+TableAsArray,1000,Insert,0.07
+TableAsArray,1000,Random Lookup,0.07
+TableAsArray,1000,Skewed Lookup,0.07
+TableAsArray,1000,Non-existent Lookup,0.15
+TableAsArray,1000,Remove,0.11
+
+TableAsList,1000,Insert,0.08
+TableAsList,1000,Random Lookup,0.08
+TableAsList,1000,Skewed Lookup,0.08
+TableAsList,1000,Non-existent Lookup,0.16
+TableAsList,1000,Remove,0.04
+
+TableAsMTF,1000,Insert,0.08
+TableAsMTF,1000,Random Lookup,0.08
+TableAsMTF,1000,Skewed Lookup,0.04
+TableAsMTF,1000,Non-existent Lookup,0.16
+TableAsMTF,1000,Remove,0.04
+
+TableAsArray,5000,Insert,0.13
+TableAsArray,5000,Random Lookup,0.13
+TableAsArray,5000,Skewed Lookup,0.15
+TableAsArray,5000,Non-existent Lookup,0.15
+TableAsArray,5000,Remove,0.08
+
+TableAsList,5000,Insert,0.41
+TableAsList,5000,Random Lookup,0.41
+TableAsList,5000,Skewed Lookup,0.40
+TableAsList,5000,Non-existent Lookup,0.81
+TableAsList,5000,Remove,0.20
+
+TableAsMTF,5000,Insert,0.41
+TableAsMTF,5000,Random Lookup,0.45
+TableAsMTF,5000,Skewed Lookup,0.18
+TableAsMTF,5000,Non-existent Lookup,0.89
+TableAsMTF,5000,Remove,0.21
+
+TableAsArray,10000,Insert,0.14
+TableAsArray,10000,Random Lookup,0.14
+TableAsArray,10000,Skewed Lookup,0.14
+TableAsArray,10000,Non-existent Lookup,0.14
+TableAsArray,10000,Remove,0.08
+
+TableAsList,10000,Insert,0.84
+TableAsList,10000,Random Lookup,0.84
+TableAsList,10000,Skewed Lookup,0.84
+TableAsList,10000,Non-existent Lookup,1.69
+TableAsList,10000,Remove,0.42
+
+TableAsMTF,10000,Insert,0.85
+TableAsMTF,10000,Random Lookup,1.00
+TableAsMTF,10000,Skewed Lookup,0.39
+TableAsMTF,10000,Non-existent Lookup,1.88
+TableAsMTF,10000,Remove,0.45
+
